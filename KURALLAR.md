@@ -24,7 +24,7 @@ Yapımcının (kanal sahibinin) Kayıp Yarı için verdiği kararlar. Yeni böl�
 - Bölüm sonunda izleyiciye doğrudan soru sorulmaz. Yerine kısa, minimal bir özet gelir: "Bunlar kimdi, ne oldu, kime güvenmeli?" merakını bırakan donmuş kareler.
 - Ekranda gün sayacı ya da şarj göstergesi yok.
 - Deli Dursun kara mizahın kaynağı; ciddiyetle delilik arasında gider gelir.
-- 2026 sahneleri (Kaan, Zeynep) bölüm başına en fazla 2–3 kısa sahne; 1552'deki gerilimi bölmez.
+- 2026 sahneleri (Kaan, Zeynep) bölüm başına en fazla 2–3 kısa sahne; 1553'deki gerilimi bölmez.
 - Her bölümün sonunda süreklilik kaydı tutulur. Doğrulanmamış tarihî bilgiler "DOĞRULAMA GEREKİYOR" diye işaretlenir.
 
 ## Üretim

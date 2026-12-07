@@ -1,36 +1,28 @@
-# KAYIP YARI — 1. Bölüm: Poyrazlı Dolunay
+# KAYIP YARI — 1. Bölüm: Poyrazlı Dolunay (Senaryo v5.3 — Animasyon Revizyonu)
 
 ## Künye
 
-**Süre:** Yaklaşık 15–17 dakika. Açılış, iki perde, 16 sahne. Bölüm, Saliha'nın boğazındaki bıçakla, "İki…" sayısında kesilir.
+- **Format:** Animasyon (yaklaşık 15–17 dakika). Açılış, iki perde, 13 sahne ve kısa kapanış özeti. Bölüm, Saliha'nın boğazındaki bıçakla, "İki…" sayısında kesilir.
+- **Anlatıcı kullanımı:** Animasyonda çizimi veya detaylandırılması zor olan karanlık atmosferi, fiziksel hızı, yüz ifadelerindeki ince değişimleri ve karakterin iç dünyasını taşır. Ekranda açıkça görülen basit hareketleri tekrar etmez; görüntünün yetişemediği boşlukları doldurur.
+- **Dil kuralı:** Mert 2026 Türkçesiyle konuşur. 1553 halkı Mert'in yalnızca temel kelimelerini anlar; hızlı veya modern konuştuğunda onu garip bir lehçe ya da "Frenkçe karışımı" sanır. Deli Dursun zindandaki uzun yalnızlığı ve sezgisiyle Mert'i kısmen çözer; Nur ise liman ve tüccar çevresinden gelen dil yatkınlığıyla Mert'i kadının diline çevirebilen tek kişidir.
+- **Mekân:** 1553 sahneleri Boğaz'ın Anadolu yakasında geçer: Nara kıyısı, Kale-i Sultaniye (bugünkü Çimenlik) ve çevresindeki kasaba. Kilitbahir karşı kıyıdadır.
+- **Ekran:** Gün sayacı ve şarj göstergesi yok.
 
-**Ton:** 1552 hızlı ve sert; 2026 kısa ve nefes aldıran. Anlatıcı az konuşur ve aksiyonun önüne geçmez; sahneleri görüntü ve kısa diyaloglar taşır. Deli Dursun kara mizahın kaynağıdır.
+## Açılış
 
-**Dil:** Günlük konuşma; hafif argo ("lan"). Ağır küfür yok.
+**[GÖRÜNTÜ]** Kapkaranlık ekran. Yalnızca su sesi. Ardından Boğaz'ın suyu yandan kesit gibi çizilir: üstte bir yöne, altta ters yöne akan iki koyu akıntı.
 
-**Ekran:** Gün sayacı ve şarj göstergesi yok.
+**ANLATICI:** Çanakkale Boğazı'nda su iki kat akar. Üstteki Ege'ye gider, alttaki Marmara'ya döner. Arada ince bir sınır vardır.
 
-**Yazım işaretleri:** **[GÖRÜNTÜ]** çizim ve kamera notu · **ANLATICI:** tek seste okunan metin · **İSİM:** replik · **[SES]** efekt · **[SESSİZLİK]** bilerek bırakılan boşluk · **[EKRAN]** ekrana yazılan metin.
+**[GÖRÜNTÜ]** İki akıntının arasında parlak bir çizgi belirir. Tepede dolunay, rüzgâr suyu kırbaçlar.
 
-**Bu bölümde yerleştirilen ipuçları:** Dedenin bilmecesi, 1975 fotoğrafı ve pirinç pusula; Topkapı'daki harita fotoğrafı; maskelinin iksirle parlayan gözleri ve pusulayı görünce donması; Murad'ın pusulayı tanıması; haritadaki pusula gülü; Hamza'nın alarmdan önce gelmesi ve çakmağı saklaması; Hayri'nin makinesindeki son kare; gardiyanların akçe fıkrası ve Corvi'nin rüşveti; Nur'un kulübeyi bilmesi; Corvi'nin şişe sayısındaki yalanı ve yüzüğü; kayadaki yüzyıllık pusula gülü kazıması.
-
-## Açılış (ilk 30 saniye)
-
-**[GÖRÜNTÜ]** Kapkaranlık ekran. Yalnızca su sesi. Sonra Boğaz'ın suyu, yandan kesit gibi: üstte bir yöne, altta öbür yöne akan çizgiler.
-
-**ANLATICI:** Çanakkale Boğazı'nda su iki kat akar. Üstteki Ege'ye gider, alttaki Marmara'ya döner. Bunu coğrafya dersinde öğrendin.
-
-**[GÖRÜNTÜ]** İki katmanın arasında ince, parlak bir çizgi belirir. Tepede dolunay.
-
-**ANLATICI:** Öğrenmediğin şu: Ay dolduğunda, poyraz estiğinde, bu çizginin arasından düşen biri bir daha aynı yıla çıkmaz.
+**ANLATICI:** Ay dolduğunda, poyraz estiğinde o çizgiden düşen bir daha aynı yıla çıkmaz.
 
 **[GÖRÜNTÜ]** Suyun yüzeyinde boş bir kayık sallanıyor. İçinde eski bir fotoğraf makinesi.
 
-**ANLATICI:** 1975'te biri düştü. Cesedi hiç bulunmadı.
-
 **[SESSİZLİK]**
 
-**ANLATICI:** Bu gece sıra sende. Ve sudan çıktığında ellerin kan içinde olacak.
+**ANLATICI:** 1975'te biri düştü. Bu gece sıra sende. Sudan çıktığında da biri ölmüş olacak.
 
 **[EKRAN]** KAYIP YARI
 
@@ -38,97 +30,81 @@
 
 ## Sahne 1 — Mutfak
 
-**[GÖRÜNTÜ]** Dar bir mutfak, gece. Mert ayakta; bir eliyle drone çantasının fermuarını çekiyor, öbür elinde telefon. Ekranda: "Çanakkale Fotoğraf Yarışması — Boğaz'da Gece — son başvuruya 58 dakika." Galeride bir an Topkapı'daki Piri Reis haritasının fotoğrafı geçer. Hamdi dede çay koyarken bir ezgi mırıldanıyor.
+**[GÖRÜNTÜ]** Dar bir mutfak, gece. Mert drone çantasını topluyor. Telefon ekranında yarışma sayacı: "Son başvuruya 58 dakika." Hamdi Dede masada eski bir albümün sayfalarını çeviriyor, bir yandan mırıldanıyor.
 
-**HAMDİ DEDE (ezgiyle):** Dolun ay doğar, poyraz eser; Nara suyu ikiye keser. Dibe düşen geri varur, yüzde kalan ileri varur.
+**HAMDİ DEDE (ezgiyle):** Dolun ay doğar, poyraz eser; Nara suyu ikiye keser…
 
-**MERT (telaşla):** Dede, yedek bataryamı gördün mü? Neyse, yeter bu.
+**MERT (fermuarı çekerken):** Dede, yine mi o türkü?
 
-**HAMDİ DEDE:** Nara'ya mı?
+**HAMDİ DEDE:** Poyraz sertleşti. Çıkma bu gece.
 
-**MERT:** Elli sekiz dakika var dede. Dolunay, Nara, tepeden. Birincilik bu.
+**MERT:** Dede, elli sekiz dakikam var. Dolunay, Nara, tepeden çekim. Yarışmayı kazanırsam babam tekneyi satmaz.
 
-**[GÖRÜNTÜ]** Dede, telefondaki haritaya eğilir.
+**HAMDİ DEDE:** Dinlemiyorsun.
 
-**HAMDİ DEDE:** O haritanın yarısı kayıp derler. Kayıp değil. Kayıp yarı Nara'nın dibinde.
+**[GÖRÜNTÜ]** Dede albümden solmuş bir fotoğrafı çekip Mert'in önüne koyar: 1975, elinde eski bir fotoğraf makinesiyle duran genç bir adam.
 
-**MERT:** Dede, şu an bilmecenin sırası değil.
+**ANLATICI:** Bu fotoğrafı bu evde hiç görmedin.
 
-**HAMDİ DEDE:** Hayri de böyle derdi.
+**MERT (durur):** Kim bu?
 
-**MERT (durur):** Hayri?
+**HAMDİ DEDE (sesi kısılarak):** Hayri. Kardeşim. On dokuzundaydı. Bir poyrazlı dolunayda Nara'ya çıktı. Sabah kayığı bulduk. Makinesi içindeydi, kendi yoktu.
 
-**[GÖRÜNTÜ]** Dede çekmeceden solmuş bir fotoğraf çıkarır: 1975, boynunda pirinç bir pusula, elinde eski bir fotoğraf makinesi olan genç bir adam.
-
-**HAMDİ DEDE:** Kardeşim. On dokuz yaşındaydı. Senin gibi fotoğraf delisi. Bir poyrazlı dolunayda Nara'yı çekmeye çıktı. Sabah kayık geldi, makinesi içindeydi. Hayri yoktu.
-
-**[SESSİZLİK]**
-
-**[GÖRÜNTÜ]** Mert fermuarı bırakır. Fotoğrafa uzun uzun bakar. Sesi kısılır.
+**[GÖRÜNTÜ]** Dede ikinci bir kare çıkarır: bulanık bir su, içinde ince, parlak bir çizgi.
 
 **MERT:** Bana hiç anlatmadın.
 
-**HAMDİ DEDE:** Anlatsam gülerdin.
+**HAMDİ DEDE:** Anlatsam inanmazdın. O sabah kayığın çarptığı kayada bir işaret gördük. Eski mi eski. Kimin kazıdığını kimse bilmedi.
 
-**MERT:** Gülmezdim dede.
+**[GÖRÜNTÜ]** Mert fotoğrafı bırakıp çantasını omzuna atar.
 
-**[GÖRÜNTÜ]** Dede bir fotoğraf daha çıkarır: solgun, bulanık bir kare. Karanlık su ve suyun içinde ince, parlak bir çizgi.
+**MERT:** Dede, o ışık kırılması, o kadar. Gitmem lazım.
 
-**HAMDİ DEDE:** Makinesindeki son kare. Kimse ne olduğunu anlamadı.
+**[GÖRÜNTÜ]** Dede ayağa kalkar, çekmeceden ipli, pirinç bir pusula çıkarır.
 
-**[GÖRÜNTÜ]** Mert'in telefonu titrer: 54 dakika. Çantayı omzuna atar. Dede önüne geçmez; çekmeceden pirinç pusulayı çıkarır.
+**HAMDİ DEDE (boğuk):** Madem dinlemiyorsun… bari bunu boynundan çıkarma. Hayri o gece yanına almamıştı.
 
-**HAMDİ DEDE:** Tıpkı kardeşim gibi inatçısın. Ne dersem diyeyim gideceksin, biliyorum.
+**[GÖRÜNTÜ]** Pusulayı Mert'in boynuna geçirir.
 
-**[GÖRÜNTÜ]** Pusulayı Mert'in boynuna takar.
-
-**HAMDİ DEDE:** Bari bu yanında olsun. Hayri o gece takmamıştı.
-
-**MERT:** Dede…
-
-**HAMDİ DEDE:** Git hadi. Baban görmeden.
+**ANLATICI:** Dedenin elleri titriyor. Pusula tenine değiyor; metal, kış gecesinden bile soğuk.
 
 ## Sahne 2 — Liman
 
-**[GÖRÜNTÜ]** Liman, gece. Balıkçı teknesi Deniz Yıldızı; kabindeki SATILIK yazısının üstüne kırmızı kalemle SATILDI yazılmış. İskelede Cemal'in karşısında göbekli, altın dişli bir balıkçı: Şükrü Reis. Bir zarf uzatıyor.
+**[GÖRÜNTÜ]** Liman, gece. Balıkçı teknesi Deniz Yıldızı. Kabindeki SATILIK yazısının üstüne kırmızı kalemle SATILDI yazılmış. İskelede Şükrü Reis, Cemal'e kalın bir zarf uzatıyor.
 
-**ŞÜKRÜ REİS:** Kaparo, Cemal. Pazartesi Deniz Yıldızı benim. Adını da değiştiririm; "Şükrü 2" güzel durur.
+**ŞÜKRÜ REİS:** Kaparo bu, Cemal. Pazartesi tekne benim. Adını da değiştiririm; "Şükrü 2" yakışır.
 
-**[GÖRÜNTÜ]** Mert, sırtında drone çantasıyla koşarak gelir. Kâğıdı görür, donar.
+**[GÖRÜNTÜ]** Mert koşarak gelir. Yazıyı ve zarfı görünce durur.
 
-**MERT:** Baba?! Şükrü'ye mi? Yirmi yıl iskelede sana gülen adama mı?
+**MERT:** Baba? Şükrü'ye mi satıyorsun? Yıllardır iskelede arkandan gülen adama mı?
 
-**ŞÜKRÜ REİS (gülerek):** Gülmek bedava, evlat. Tekne değil.
+**ŞÜKRÜ REİS (gülerek):** Gülmek bedava, delikanlı. Tekne değil.
 
-**[GÖRÜNTÜ]** Şükrü gider. Mert zarfa uzanır; Cemal elini çeker.
+**[GÖRÜNTÜ]** Şükrü uzaklaşır. Mert zarfa uzanır, Cemal elini geri çeker.
 
-**MERT:** Ver o zarfı geri. Bu gece Nara'yı fotoğraflayacağım, ödül borcu kapatır.
+**MERT:** Geri ver şunu. Bu gece Nara'yı çekiyorum, ödül borcun yarısını kapatır.
 
-**CEMAL:** Hayırdır? Sen kimsin de benim borcumu kapatıyorsun? Önce okulunu bitir, adam ol.
+**CEMAL:** Benim borcumu senin fotoğrafın mı kapatacak? Önce elin ekmek tutsun.
 
-**MERT:** Bir kere de bana güven!
-
-**CEMAL:** Güvenecek bir şey yap da güveneyim. O yüzden bu gece denize çıkmak yok. Poyraz var.
-
-**MERT:** Sen hiç denemedin ki! Hep "olmaz". Tekneyi en sevmediğin adama da bu yüzden satıyorsun.
+**MERT:** Bir kere de güven be baba! Hep kaçıyorsun zaten. Tekneyi bile bana inat, en sevmediğin adama satıyorsun.
 
 **[SESSİZLİK]**
 
-**[GÖRÜNTÜ]** Cemal yaklaşır. Sesi alçalır.
+**[GÖRÜNTÜ]** Cemal bir adım yaklaşır.
 
-**CEMAL:** Bir daha bana böyle konuşma. Tekne gider, yenisi alınır. Sen gidersen ne yaparım ben?
+**CEMAL:** Borç benim derdim. Bu havada Nara'ya çıkılmaz. Tekne giderse yenisini bulurum. Sen gidersen ne yaparım?
 
-**[GÖRÜNTÜ]** Cemal gider. Mert'in telefonu titrer: görüntülü arama. Ekranda yan yana Kaan ve Zeynep.
+**[GÖRÜNTÜ]** Cemal arkasını dönüp gider. Mert olduğu yerde kalır. Telefonu titrer: görüntülü arama. Ekranda yan yana Kaan ve Zeynep.
 
-**KAAN:** Mert! Elli dakika kaldı, sen hâlâ babanla mı kavga ediyorsun? Yarışmayı Şükrü'nün yeğeni kazanacak, haberin olsun.
+**KAAN:** Mert! Kırk beş dakika kaldı, sen hâlâ iskelede Cemal amcayla mı bakışıyorsun? Yarışmayı Şükrü'nün yeğeni kazanacak, haberin olsun.
 
-**MERT:** Şükrü'nün yeğeni mi katılmış?!
+**MERT:** Şükrü'nün yeğeni de mi katılmış?!
 
-**KAAN:** Kanka, çocuk telefonunu sopanın ucuna bağlayıp "drone çekimi" diye göndermiş.
+**KAAN:** Kanka, çocuk telefonunu sopanın ucuna bağlayıp "drone çekimi" diye yüklemiş. Yorumlarda herkes bayılmış.
 
-**ZEYNEP:** Kaan, sus. Mert, bu gece Nara'ya çıkmıyorsun, değil mi?
+**ZEYNEP (Kaan'ı dirsekleyerek):** Kaan, sus. Mert, bu gece Nara'ya çıkmıyorsun, değil mi?
 
-**MERT:** Çıkıyorum.
+**MERT:** Şimdi çıkıyorum.
 
 **KAAN:** Süper. Ben drone'un sigortasını hallederim, Zeynep de helvayı.
 
@@ -136,39 +112,33 @@
 
 **KAAN:** Ne? Helva güzel.
 
-**ZEYNEP:** Poyraz var Mert. Gitme.
+**ZEYNEP:** Rüzgâr kırk knot, Mert. Yarın çekersin. Lütfen.
 
-**MERT:** Sen de mi? Kimse inanmıyor zaten bana.
+**MERT:** Yarın tekne yok, Zeynep.
 
-**[GÖRÜNTÜ]** Mert aramayı kapatır. Son karede Zeynep'in yüzü, bir şey söylemek üzereyken donup kalır. Mert iskelede bağlı sandala atlar, ipi çözer. Telefonda: 47 dakika.
+**[GÖRÜNTÜ]** Mert aramayı kapatır. Ekranda Zeynep'in yüzü, bir şey söyleyecekken donup kalır. Mert iskeledeki sandala atlayıp halatı çözer.
+
+**ANLATICI:** Arkadaşlarının sesi telefonda kaldı. Artık yalnızca poyraz var.
 
 ## Sahne 3 — Nara, gece yarısı
 
 **[GÖRÜNTÜ]** Sandal dalgaların üstünde sarsılıyor. Dev bir dolunay. Drone havada; kumandanın ekranında ayın suya düşen gümüş yolu.
 
-**MERT (ekrana):** İşte bu! Gör bunu baba!
+**[GÖRÜNTÜ]** Ekranda, sandalın tam altında ince, parlak bir çizgi belirir. Mert sandalı akıntıya karşı tutmaya çalışır.
 
-**[GÖRÜNTÜ]** Ekranda, sandalın tam altında, suyun derinliğinde ince ve parlak bir çizgi. Akıntının kendisi parlıyor gibi. Boynundaki pusulanın ibresi deli gibi dönmeye başlar.
+**ANLATICI:** Boynundaki pusulanın ibresi dönmeye başlıyor. Önce yavaş, sonra deli gibi. Alttaki çizgi sandalı kendine çekiyor.
 
-**ANLATICI:** Boynundaki pusula çıldırmış gibi dönüyor. Sen ekrandan başını kaldırmıyorsun.
+**MERT:** Ne oluyor lan?
 
-**MERT:** Bu ne lan?
-
-**[GÖRÜNTÜ]** Kumandada kırmızı uyarı: KUVVETLİ RÜZGÂR. Mert uyarıyı kapatır, ışığı görmek için sandalın kenarına eğilir.
-
-**[GÖRÜNTÜ]** Dev bir dalga yandan vurur. Sandal yatar. Mert suya düşer. Kumanda batar. Yukarıda drone, sahibi olmadan havada asılı kalır.
-
-**ANLATICI:** Bir dalga. Sadece bir dalga. Sandal yan yatıyor ve sen ne olduğunu anlamadan suyun altındasın.
+**[GÖRÜNTÜ]** Kumandada kırmızı uyarı: KUVVETLİ RÜZGÂR. Dev bir dalga yandan vurur. Sandal devrilir. Mert suya düşer.
 
 ## Sahne 4 — Su altı
 
-**[GÖRÜNTÜ]** Mert yukarı çırpınıyor ama görünmeyen bir el onu aşağı çekiyor. Su iki katman: üstte bir yöne, altta öbür yöne akan çizgiler. Pusula boynunda parlıyor. Mert ikisinin arasındaki parlak sınırı geçer.
+**[GÖRÜNTÜ]** Karanlık su. Üstte bir yöne, altta ters yöne akan akıntı çizgileri. Boynundaki pusula parlıyor.
 
-**ANLATICI:** Yukarı çıkmak istiyorsun ama su seni aşağı çekiyor. Üstünde bir nehir bir yana, altında bir nehir öbür yana akıyor. Ve aralarında o ışık.
+**ANLATICI:** Yukarı çırpınıyorsun ama bir şey seni aşağı çekiyor. İki akıntının arasındaki parlak sınırı geçiyorsun. Nefesin bitiyor. Yukarıdaki ay ışığı bir an sönüyor… Yeniden yandığında gökyüzü ateş rengi.
 
-**[SESSİZLİK]** Yalnızca kalp atışı.
-
-**[GÖRÜNTÜ]** Ayın ışığı söner. Sonra yeniden belirir: turuncu ve titrek. Ateş.
+**[GÖRÜNTÜ]** Ekran turuncu ve titrek bir alev ışığına döner.
 
 ## Sahne 5 — Nara kıyısı, yanan kulübe
 
@@ -176,37 +146,27 @@
 
 **[SES]** Ateşin çıtırtısı. Bir kadın çığlığı.
 
-**[GÖRÜNTÜ]** Maskelilerden biri durur, Mert'i görür. Kemerinden küçük bir şişe çıkarıp bir dikişte içer. Maskenin deliklerinde gözlerinin damarları mor bir ışıkla parlar.
+**[GÖRÜNTÜ]** Maskelilerden biri durur, Mert'i görür. Kemerinden küçük bir şişe çıkarıp içer. Maskenin göz deliklerinde damarlar mor bir ışıkla parlar.
 
-**[GÖRÜNTÜ]** Adam inanılmaz bir hızla gelir. Mert'i tek eliyle yakasından tutup havaya kaldırır ve kayalara fırlatır. Mert'in nefesi kesilir.
+**ANLATICI:** Hiçbir insan bu kadar hızlı olmamalı. Daha gözünü kırpamadan önünde bitiyor, tek eliyle seni kayalara fırlatıyor.
 
-**ANLATICI:** Tek eliyle. Bir insanın bu kadar güçlü olmaması gerekir.
+**[GÖRÜNTÜ]** Bıçak iner. Mert yuvarlanır; yerden yanan bir tahta kapıp adamın bileğine vurur.
 
-**MERT:** Dur! Dur, ben bir şey…
-
-**[GÖRÜNTÜ]** Bıçak iner. Mert yuvarlanır; bıçak kayaya çarpıp kıvılcım saçar. Mert yerden yanan bir tahta kapar ve adamın bileğine bütün gücüyle vurur. Et cızırdar. Adam bağırmaz bile, ama bıçak elinden düşer.
-
-**ANLATICI:** Elin yerde bir şey buluyor. Yanan bir tahta. Düşünmüyorsun, vuruyorsun.
-
-**[GÖRÜNTÜ]** Ay ışığında Mert'in boynundaki pusula parlar. Maskeli donup kalır.
+**ANLATICI:** Et cızırdıyor. Adam bağırmıyor bile. Bıçağı bırakıp donup kalıyor; gözü boynundaki pusulada.
 
 **MASKELİ (fısıltıyla, yabancı aksanla):** La bussola…
 
-**ANLATICI:** Seni öldürmeye gelen adam bıçağını unuttu. Gözü boynundaki pusulada.
+**[SES]** Kayıktan sert bir ses: "Bırak! Geliyorlar!"
 
-**[SES]** Kayıktan sert bir ses: "Bırak onu! Gidiyoruz!"
+**[GÖRÜNTÜ]** Maskeli kayığa koşar, kayık karanlığa karışır. Kulübenin önünde yaşlı bir adam yerde: Murad Efendi, kaftanı kan içinde. Yanında genç bir kadın, Saliha. Mert koşup montunu yaraya bastırır.
 
-**[GÖRÜNTÜ]** Maskeli bir an pusulaya, bir an kayığa bakar. Sonra Mert'i parmağıyla gösterir ve kayığa koşar. Kayık karanlığa karışır.
+**SALİHA:** Çekil! Dokunma!
 
-**[GÖRÜNTÜ]** Kulübenin önünde yaşlı bir adam yerde: Murad Efendi, kaftanı kan içinde. Yanında genç bir kadın, Saliha; yarayı kapatmaya çalışıyor. Mert koşar, montunu çıkarıp yaraya bastırır.
+**MERT:** Kanı durmuyor, bastırmam lazım!
 
-**SALİHA:** Çekil babamdan!
+**[GÖRÜNTÜ]** Murad Efendi gözlerini açar, bakışı Mert'in boynundaki pusulaya takılır.
 
-**MERT:** Bastır! Buraya! Bırakma!
-
-**[GÖRÜNTÜ]** Murad Efendi gözlerini açar. Bakışı Mert'in boynundaki pusulaya takılır. Gözleri büyür.
-
-**MURAD EFENDİ:** O pusula… sudan… dolunayda… Yâ Rabbi. Gerçekmiş!
+**MURAD EFENDİ (hırıltıyla):** O pusula… sudan… dolunayda… Yâ Rabbi. Gerçekmiş!
 
 **SALİHA:** Baba, ne gerçek? Ne diyorsun?
 
@@ -218,505 +178,419 @@
 
 **[GÖRÜNTÜ]** Kulağına bir şey daha fısıldar. Mert duymaz. Murad'ın eli düşer.
 
+**ANLATICI:** Son sözünü duymuyorsun. O söz yalnızca kızının.
+
 **SALİHA:** Baba? Baba!
 
-**[GÖRÜNTÜ]** Saliha bir an babasına bakar, sonra yanan kulübeye döner.
+**[GÖRÜNTÜ]** Saliha bir an babasına bakar, sonra yanan kulübeye döner. Mert engel olamadan alevlere dalar.
 
-**MERT:** Dur! Girme oraya!
+**ANLATICI:** Çatı kirişi çöküyor. Bir an onun da gittiğini sanıyorsun. Sonra dumanın içinden çıkıyor, göğsüne pirinç bir tüp bastırmış. Sol avucu yanmış; acıyı duymuyor bile.
 
-**[GÖRÜNTÜ]** Saliha alevlere dalar. Çatı kirişi yanında çöker. Bir an hiçbir şey görünmez. Sonra Saliha dumanın içinden, kucağında pirinç bir tüple çıkar. Sol avucu yanmış; acısını belli etmeden tüpü koynuna saklar.
+**[GÖRÜNTÜ]** Saliha'nın sol avucu yanmıştır; tüpü koynuna saklar.
 
-**ANLATICI:** Çatı çöktü. Bir an, içeride kimsenin sağ kalmadığını sandın.
+## Sahne 6 — Askerler ve kale kapısı
 
-**SALİHA:** Babam buna ömrünü verdi. Yanmasına izin vermem.
+**[GÖRÜNTÜ]** Karanlıktan meşaleler belirir. Önde Hamza, arkasında üç azap. Hamza cesedi görünce donar.
 
-## Sahne 6 — Askerler
+**ANLATICI:** Bir asker için tuhaf bir yüz. Öfke yok. Korku var.
 
-**[GÖRÜNTÜ]** Karanlıktan meşaleler belirir. Önde Hamza, arkasında üç azap. Hamza cesedi görünce donup kalır. Yüzünde öfke yok, korku var. Yalnızca bir an.
+**HAMZA (kendi kendine, boğuk):** Bu gece burada ne işi vardı…
 
-**ANLATICI:** Bir asker için tuhaf bir yüz. Öfke değil. Korku.
+**[SES]** Ancak şimdi, uzaktan Kale-i Sultaniye'nin alarm borusu.
 
-**[SES]** Ancak şimdi, uzaktan Kilitbahir'in alarmı.
-
-**[GÖRÜNTÜ]** Hamza'nın bakışı Mert'e kayar: ıslak, yabancı, elleri kan içinde, ayağının dibinde bir bıçak. Korku öfkeye döner.
+**[GÖRÜNTÜ]** Hamza'nın bakışı ıslak, elleri kanlı Mert'e kayar.
 
 **HAMZA:** Tutun şunu!
 
-**[GÖRÜNTÜ]** Mert düşünmeden koşar. Kayalardan atlar, kayar, kalkar. Arkasında meşaleler. Bir azabın fırlattığı mızrak yanındaki kayaya saplanır. Mert dönüp bakarken Hamza yandan bir boğa gibi çarpar; ikisi kumlara yuvarlanır.
+**[GÖRÜNTÜ]** Mert kaçmaya çalışır, mızrak kayaya saplanır, Hamza onu yere yıkar. Boğuşmada pusulanın ipi kopup kumlara düşer; Saliha kimse görmeden alıp avucunda saklar.
 
-**ANLATICI:** Koşuyorsun. Neden kaçtığını sen de bilmiyorsun. Ama kaçmak, suçlu görünmenin en hızlı yolu.
+**ANLATICI:** Pusula boynundan kopuyor; fark etmiyorsun bile. Kumda bir an parlıyor… sonra yok.
 
-**[GÖRÜNTÜ]** Boğuşmada pusulanın ipi kopar. Pusula kumlara düşer. Kimse görmez. Saliha görür.
+**HAMZA:** Kimsin ulan sen?! Kimin adamısın?!
 
-**ANLATICI:** Dedenin pusulası kumlara düştü. Sen fark etmedin. Biri etti.
-
-**HAMZA (dizini Mert'in göğsüne bastırarak):** Kimin adamısın lan sen?! Kim gönderdi seni?!
-
-**MERT:** Kimse! Yardım ediyordum!
-
-**HAMZA:** Kaçarak mı?!
+**MERT:** Kimsenin adamı değilim! Yardım ediyordum, ambulans çağırın!
 
 **AZAP 1:** Bu ne biçim lisan? Frenk mi bu?
 
-**MERT:** Türk'üm ben! Çanakkaleliyim!
+**HAMZA:** Kılığına bak. Acayip bir şey bu.
 
-**AZAP 1:** Çanak mı? Çanakçının oğlu mu bu?
+**SALİHA (titreyen ama sert bir sesle):** Hamza, bırak! Babama yardım ediyordu, gördüm!
 
-**AZAP 2:** Çanağı boş, kafası gibi.
+**HAMZA:** Karanlıkta ne gördün, hatun? Bıçak elinin dibindeydi! Bağlayın!
 
-**AZAP 1:** Kalede çanak çok kırılır, evlat. Bir de seninkini kırmayalım.
+**[GÖRÜNTÜ]** Azaplar Mert'i kıyı yolundan sürükleyerek Kale-i Sultaniye'ye götürür. Mert başını kaldırıp şehrin olması gereken yere, sonra karşı kıyıya bakar.
 
-**[GÖRÜNTÜ]** Saliha, kimse bakmazken eğilir, pusulayı kumlardan alıp avucunda saklar.
+**ANLATICI:** Orada Çanakkale olmalı. Ne sokak lambası var, ne araba farı, ne de alçalan bir uçak. Karşıda Kilitbahir de kapkaranlık.
 
-**SALİHA:** Hamza, bırak! Babamı kurtarmaya çalıştı, gördüm!
+**[GÖRÜNTÜ]** Kale kapısı. Meşaleler, saman balyaları. Azaplar Mert'i dizlerinin üstüne çöktürür; tam o anda Mert telefonu kot cebinden çorabına kaydırır.
 
-**HAMZA:** Hırsızlar ganimeti bölüşürken de dövüşür, hanım. Bağlayın!
-
-**[GÖRÜNTÜ]** Azaplar Mert'in kollarını sertçe bağlar. Hamza son bir kez kayığın kaybolduğu karanlığa bakar.
-
-## Sahne 7 — Kıyı yolu
-
-**[GÖRÜNTÜ]** Mert iki azabın arasında itilerek yürütülüyor. İleride taş surlu bir kale.
-
-**MERT (sinirli sinirli gülerek):** Tamam, anladım. Şaka programı. Kamera nerede?
-
-**AZAP 1 (ensesine bir şaplak atarak):** Yürü, katil.
-
-**[GÖRÜNTÜ]** Mert karşı kıyıya bakar. Kilitbahir'de tek bir lamba yok. Elektrik direği yok. Gökyüzünde uçak yok. Mert'in gülümsemesi yavaşça silinir.
-
-**ANLATICI:** Bir şehrin bütün ışıklarını kimse söndüremez.
-
-## Sahne 8 — Kale kapısı
-
-**[GÖRÜNTÜ]** Kalenin ahşap kapısı. Meşaleler, kuru saman balyaları.
+**ANLATICI:** Diz çökerken telefonu çorabına itiyorsun. Kimse görmüyor.
 
 **HAMZA:** Üstünü arayın.
 
-**[GÖRÜNTÜ]** Mert "Ayakkabımın bağı!" diye eğilir ve kot cebindeki telefonu çorabına kaydırır. Bir saniye. Asker öbür cepten plastik bir çakmak çıkarır, evirip çevirir. Başparmağı tekerleğe sürtünür.
+**[GÖRÜNTÜ]** Azap Mert'in cebinden plastik bir çakmak çıkarır, çarkını çevirir.
 
 **[SES]** "Çıt." Küçük bir alev.
 
-**AZAP:** Ateş! Elinde ateş tutuyor! Büyücü bu!
+**AZAP 1 (irkilip çakmağı düşürür):** Tövbe! Şeytan işi bu!
 
-**[GÖRÜNTÜ]** Asker çakmağı fırlatır. Çakmak saman balyasına düşer; saman tutuşur. Kaos: biri kılıcını çeker, biri kova arar, bir at şahlanır. Mert fırsatı görür ve bağlı elleriyle kapıya doğru atılır.
+**[GÖRÜNTÜ]** Saman balyası alev alır. Karışıklıkta Mert kapıya atılır ama Hamza mızrak sapıyla karnına vurup onu yere serer.
 
-**ANLATICI:** Bir çakmak, bir saman balyası ve yarım dakikalık bir kaos. Kapıya üç adım var.
+**AZAP 2:** Ağa, o şeytan aletini denize atalım!
 
-**[GÖRÜNTÜ]** Üç adım. Hamza'nın mızrak sapı karnına iner. Mert iki büklüm yere yığılır.
+**HAMZA:** Ben hallederim.
 
-**MERT (inleyerek):** Çakmak o… bakkalda iki lira…
+**[GÖRÜNTÜ]** Hamza sönen samanın yanından çakmağı alır. Denize doğru yürümez; azaplar Mert'i kaldırırken, kimse görmeden çakmağı kemerine sokar.
 
-**[GÖRÜNTÜ]** Saman söndürülür. Hamza çakmağı yerden alır, uzun uzun bakar ve kemerine sokar. Kimse fark etmez.
+**ANLATICI:** "Ben hallederim" dedi. Ama çakmak denize gitmedi; kemerine girdi.
 
-**ANLATICI:** "Şeytan işi" dediği aleti denize atmadı. Kendi kemerine soktu.
+**HAMZA:** Kadıya bunu da söyleriz. Katil bir, büyücü iki.
 
-**HAMZA:** Kadıya bunu da söyleriz. Katil bir, büyücü iki. 
+## Sahne 7 — Kale zindanı
 
-## Sahne 9 — Kale zindanı
+**[GÖRÜNTÜ]** Mert taş hücreye itilir. Kapı kilitlenir.
 
-**[GÖRÜNTÜ]** Mert taş bir hücreye itilir, yüzüstü düşer. Kapı kapanır. Kilit.
+**MERT (kapıya vurarak):** Çıkarın beni! Suçum yok! Avukat istiyorum! Polis!
 
-**MERT (kapıya vurarak):** Çıkarın beni lan! Ben bir şey yapmadım! Avukat istiyorum! Polis!
+**GARDİYAN 1 (dışarıdan):** Kes sesini! Ne saçmalıyor bu?
 
-**GARDİYAN 1 (kapıya bir tekme atarak):** Bir daha vurursan o elini keserim!
+**[SES]** Hücrenin karanlık köşesinden yavaş bir alkış.
 
-**GARDİYAN 2:** Kesme, kadı kolsuz katil sevmez. Astırması zor oluyor.
+**DELİ DURSUN:** Bravo! Çok güzel bağırdın. Ben ilk gecemde "avukat" demeyi akıl edememiştim. Ne demek o?
 
-**[SES]** Hücrenin karanlık köşesinden alkış.
+**[GÖRÜNTÜ]** Köşede zincirli, sıska, yaşlı bir adam. Bir gözü buz gibi beyaz. Avucunda bir sıçan.
 
-**DELİ DURSUN:** Bravo! Çok güzel bağırdın. Ben ilk gecemde "avukat" demeyi aklıma getirememiştim. Ne demek o?
+**MERT (geri çekilerek):** Seni savunan adam işte! Sen kimsin ya?
 
-**[GÖRÜNTÜ]** Köşede zincire vurulmuş, sıska, yaşlı bir adam. Bir gözü buz gibi beyaz. Avucunda bir sıçan.
-
-**MERT:** Sen kimsin?
-
-**DELİ DURSUN:** Dursun. Bu da avukatım, Paşa. Ücretini peynirle alır. Peynirin var mı?
+**DELİ DURSUN:** Dursun. Ha, bende de var. *(Sıçanı gösterir.)* Avukatım, Paşa. Ücretini peynirle alır. Peynirin var mı?
 
 **MERT:** Yok.
 
 **DELİ DURSUN (sıçana):** Paşa, davayı almıyoruz.
 
-**MERT:** Kaç yıldır buradasın?
+**[GÖRÜNTÜ]** Dursun zincirini şıngırdatarak Mert'e yaklaşır, burnunu Mert'in ıslak yakasına dayayıp koklar.
 
-**DELİ DURSUN:** On bir. İlk yıl kaçmayı denedim. İkinci yıl da. Üçüncü yıl tünel kazdım; gardiyanın yatağına çıktı. Adam o günden beri evlenemiyor, benim yüzümden.
+**DELİ DURSUN:** Deniz kokuyorsun. Tuzlu. *(Gözlerini kısar.)* Balık mısın?
+
+**MERT:** Ne?!
+
+**DELİ DURSUN:** Balıksan söyle. Balıklarla aram bozuk. Biri bana sır vermişti, ertesi gün kızarttılar. Çok üzüldüm. *(Bir an susar.)* Lezzetliydi ama.
+
+**DELİ DURSUN (birden neşeyle):** On bir yıldır buradayım. Ya da on iki. Duvar sayıyor, ben saymıyorum; duvarla küsüz. İlk yıl kaçmayı denedim. İkinci yıl da. Üçüncü yıl tünel kazdım; gardiyanın yatağına çıktı. Adam o günden beri evlenemiyor, benim yüzümden.
 
 **GARDİYAN 1 (dışarıdan):** Sus Dursun!
 
 **DELİ DURSUN (fısıltıyla):** Gördün mü? Hâlâ alıngan.
 
-**MERT (duvara yığılarak):** Bir bu eksikti. Katil, büyücü… bir de deliyle mi uğraşacağım lan şimdi?
+**MERT:** Bir bu eksikti… Katil, büyücü, şimdi de deli.
 
-**DELİ DURSUN:** Bir kere asıldım biliyor musun? İp koptu. Kadı "Allah'ın işi" dedi, bıraktılar. *(Kahkaha atar.)* Allah bile istemedi beni evlat!
+**DELİ DURSUN (alınmış):** Deli değilim. Delilik için kadıdan izin lazım; vermedi.
 
-**[GÖRÜNTÜ]** Kahkaha bir anda kesilir. Beyaz gözü Mert'e döner. Sesi bambaşka: ağır, net.
+**DELİ DURSUN:** Bir kere asıldım biliyor musun? İp koptu. Kadı "Allah'ın işi" dedi, bıraktılar. *(Kahkaha atar.)* Allah bile istemedi beni, evlat!
+
+**[GÖRÜNTÜ]** Kahkaha bir anda kesilir. Dursun'un beyaz gözü Mert'e döner. Sesi bambaşka: ağır, net.
 
 **DELİ DURSUN:** Deli olsaydım on bir yıl dayanamazdım. Burada akıllı kalmanın bedeli delilik.
 
-**[GÖRÜNTÜ]** Mert donar. Dursun yeniden sıçana döner.
+**[GÖRÜNTÜ]** Mert donar, gözlerini karşısındaki taş duvara diker. Dursun yeniden sıçana döner.
 
-**DELİ DURSUN:** Paşa, bak, ilk gecesi. Ben de ilk gecemde böyle duvara bakmıştım. Sonra duvar bana bakmaya başladı.
+**DELİ DURSUN:** Bak hele, ilk gecesi. Ben de ilk gecemde böyle duvara bakmıştım. Sonra duvar bana bakmaya başladı. Hâlâ bakıyor. *(Duvara)* Ne bakıyorsun?
 
-**[GÖRÜNTÜ]** Dursun horlamaya başlar. Mert telefonu çorabından çıkarır. Şebeke yok. "Babam" kişisine dokunur: Arama başarısız. Bir daha. Ekranın mavi ışığı hücreyi doldurur.
+**[GÖRÜNTÜ]** Dursun yan yatar, anında horlamaya başlar. Dışarıdan nöbet değişimi sesleri gelir.
 
-**[GÖRÜNTÜ]** Dursun'un horlaması kesilir. Doğrulur, telefona bakar, iki eliyle ağzını kapatır.
+**GARDİYAN 2 (dışarıdan):** Piri Reis'in kâtibini öldürmüşler. Reis'in de Mısır'da başı dertteymiş. Sultan Süleyman Han'ın otuz üçüncü yılı hayırlı başlamadı.
+
+**ANLATICI:** Tarih dersinden aklında kalan tek şey: Kanuni tahta 1520'de çıktı. Otuz üçüncü yılı… 1553.
+
+**[GÖRÜNTÜ]** Mert duvara yaslanıp yere kayar. Nefesi hızlanır.
+
+**MERT (fısıltıyla):** Yok… olamaz bu.
+
+**[GÖRÜNTÜ]** Çorabına sakladığı telefonu çıkarır. Şebeke yok. "Babam"a basar: "Arama başarısız." Ekranın mavi ışığı hücreyi aydınlatır. Dursun'un horlaması kesilir. Doğrulup iki eliyle ağzını kapatır.
 
 **DELİ DURSUN (fısıltıyla):** Evlat… ayı cebinde mi taşıyorsun?
 
-**[GÖRÜNTÜ]** Mert'in parmağı yanlışlıkla ön kameraya basar. Ekranda Dursun'un kendi yüzü belirir. Dursun çığlık atarak geri sıçrar.
+**[GÖRÜNTÜ]** Mert'in parmağı yanlışlıkla ön kameraya değer. Ekranda Dursun'un yüzü belirir. Dursun çığlık atıp geri sıçrar.
 
-**DELİ DURSUN:** İçeride biri var! Paşa, taşın içine bir ihtiyar hapsetmişler!
+**DELİ DURSUN:** İçeride biri var! Taşın içine bir ihtiyar hapsetmişler!
 
-**MERT:** O sensin.
+**MERT (titreyen sesle):** O sensin.
 
 **DELİ DURSUN (ekrana yaklaşıp):** …Ben bu kadar yaşlı değilim.
 
-**[GÖRÜNTÜ]** Dursun ekrana uzun uzun bakar, sonra saçını düzeltir.
+**[GÖRÜNTÜ]** Dursun ekrana uzun uzun bakar, sonra saçını düzeltir. Ekrandaki adam da düzeltir. Dursun şüpheyle gözünü kısar.
 
-**DELİ DURSUN:** On bir yıldır ilk kez yüzümü görüyorum. *(Bir an susar.)* Kapat şunu. Sevmedim bu adamı.
+**DELİ DURSUN:** Taklidimi yapıyor. *(Bir an susar.)* On bir yıldır ilk kez yüzümü görüyorum. Kaldır şunu. Sevmedim bu adamı; bana borcu varmış gibi bakıyor.
 
-**[GÖRÜNTÜ]** Mert ekranı karartır. Dursun yeniden yatıp gözlerini kapatır.
+**[GÖRÜNTÜ]** Mert ekranı kapatmak isterken yanlışlıkla fener simgesine dokunur. Keskin beyaz ışık hücrede patlar. Dursun koluyla gözünü kapatıp bağırır.
 
-**DELİ DURSUN (sakin, net):** O taşı kimseye gösterme. Bu kalede cine taş diyenler ateşe odun der.
+**DELİ DURSUN:** Kapat! Kör edeceksin!
 
-**DELİ DURSUN (hemen ardından):** Paşa, sen de bir şey görmedin.
+**[GÖRÜNTÜ]** Mert feneri söndürür. Karanlık. Dursun kolunu yavaşça indirir; sesi bir anda sakin, fısıltı gibi.
 
-**[GÖRÜNTÜ]** Mert boynunu yoklar. Pusula yok. Panikle üstünü, yeri arar.
+**DELİ DURSUN:** O ışığı kimseye gösterme. Bu kalede bilmedikleri her şeye büyü derler, yakarlar.
 
-**MERT (fısıltıyla):** Hay ben böyle gecenin…
+**DELİ DURSUN (hemen ardından, sıçana, neşeyle):** Paşa, sen de bir şey görmedin. Gördüysen yalan söyle; sıçansın, sana kim inanır.
 
-**GARDİYAN 2 (dışarıdan):** Piri Reis'in kâtibini öldürmüşler. Reis de Mısır'da, başı dertteymiş. Sultan Süleyman Han'ın otuz üçüncü yılı hayırlı başlamadı.
+**[GÖRÜNTÜ]** Dursun yeniden yatar, gözlerini kapatır. Mert teselli arar gibi boynuna uzanır: pusula yoktur.
 
-**ANLATICI:** Süleyman tahta 1520'de çıktı. Otuz üçüncü yıl. Bin beş yüz elli iki.
+**MERT:** Dedemin pusulası… yok!
 
-**GARDİYAN 1:** Hasan, sana bir fıkra anlatayım.
+**[SES]** Pencereden bir tıkırtı.
 
-**GARDİYAN 2:** Yine mi?
+**[GÖRÜNTÜ]** Pencere parmaklıklarının ardında ayı kapatan bir gölge belirir. Parmaklığa tutunan elin bileğinde taze bir yanık sargısı. Karanlıkta iki mor nokta.
 
-**GARDİYAN 1:** Dinle. Bir gece bekçinin biri nöbette. Adamın biri gelmiş: "Sana bir akçe vereyim, bu gece kapıya bakma." Bekçi almış.
+**ANLATICI:** Parmaklığı tutan bilekte bir sargı. Bu geceden kalma.
 
-**GARDİYAN 2 (kıkırdayarak):** Alır tabii.
+**GÖLGE (yabancı aksanla):** Sudan gelen. Pusula ve harita nerede?
 
-**GARDİYAN 1:** Biraz sonra başka biri gelmiş: "Sana iki akçe vereyim, pencereye bakma." Onu da almış.
+**MERT:** Sen… kulübedeki adamsın! Bilmiyorum!
 
-**[GÖRÜNTÜ]** Gardiyan 2'nin kıkırtısı kesilir.
+**[GÖRÜNTÜ]** Mert panikle telefonu kalkan gibi kaldırır; parmağı yine fenere basar. Beyaz ışık pencereye çarpar. Gölge iki eliyle gözlerini kapatıp geri çekilir; mor damarlar sönecekmiş gibi titrer.
 
-**GARDİYAN 1:** Sabah olmuş, kale bomboş! Kadı bekçiye sormuş: "Be adam, sen bütün gece neye baktın?" Bekçi demiş ki: "Akçelere, efendim!"
+**GÖLGE (tıslayarak):** Maledetto!
 
-**[GÖRÜNTÜ]** Gardiyan 1 kahkahayı basar. Tek başına güler. Gardiyan 2 gülmez.
+**[GÖRÜNTÜ]** Mert feneri söndürür. Gölge parmaklıklara yeniden yaklaşmaz; karanlıktan konuşur.
 
-**GARDİYAN 2:** …Bu fıkra mı, itiraf mı?
+**GÖLGE:** Kadının önüne çıkana kadar vaktin az.
 
-**[GÖRÜNTÜ]** Gardiyan 1'in kahkahası yavaş yavaş söner.
+**[GÖRÜNTÜ]** Gölge kaybolur.
 
-**GARDİYAN 1:** Fıkra.
+**MERT:** Gardiyan! Pencerede katil var!
 
-**GARDİYAN 2:** Bana bir akçe vermişlerdi.
+**GARDİYAN 1 (dışarıdan):** Kapa çeneni, uyu!
 
-**GARDİYAN 1:** Bana iki.
-
-**[SESSİZLİK]** İkisi de yavaşça başını karanlık koridora çevirir. Uzaktan bir damla sesi.
-
-**GARDİYAN 2:** Ben bu fıkrayı hiç duymadım.
-
-**GARDİYAN 1:** Ben de hiç anlatmadım.
+**DELİ DURSUN (uykusunda):** Paşa da görmedi.
 
 **[GÖRÜNTÜ]** Mert telefonu köşedeki gevşek bir taşın arkasına saklar.
 
 **DELİ DURSUN (gözleri kapalı):** İyi sakladın. Ama Paşa yerini biliyor. Peynir getir, unutsun.
 
-**[SES]** Pencereden bir tıkırtı.
+**DELİ DURSUN (uykusunda mırıldanarak):** Ay iki kere dolar, kapı bir kere açılır… Bunu bana bir balık söyledi. Yalancının tekiydi.
 
-**[GÖRÜNTÜ]** Parmaklıkların ardında ayı kapatan bir gölge. Parmaklığa dayanmış bir el: bileğinde taze bir yanık.
+## Sahne 8 — Nara, 2 Şubat 2026, şafak
 
-**GÖLGE (yabancı aksanla):** Sudan gelen. Pusula nerede?
+**[GÖRÜNTÜ]** Aynı kayalar; uzakta sahil güvenlik botunun mavi ışıkları. Mert'in boş sandalı kayalara vurmuş. Cemal beline kadar suyun içinde.
 
-**MERT:** Sen… kulübedeki adam!
+**ANLATICI:** Aynı kayalar, 2026. Senin yokluğunun ilk sabahı.
 
-**GÖLGE:** Pusula. Ve ihtiyarın haritası. Nerede?
+**CEMAL:** Mert!
 
-**MERT:** Bilmiyorum! Yemin ederim bilmiyorum!
+**[GÖRÜNTÜ]** Kıyıda şarjı bitip düşmüş drone. Cemal onu alıp göğsüne bastırır. Kaan ve Zeynep nefes nefese kayalara iner.
 
-**GÖLGE:** Öyleyse bul. Kadıya kadar vaktin var. Çok uzun bir süre değil.
+**KAAN:** Cemal amca, sahil güvenlik ne diyor? Bulurlar, değil mi? *(Kimse cevap vermez.)* Bulurlar.
 
-**[GÖRÜNTÜ]** Gölge kaybolur. Mert parmaklıklara atılır. Boş bir hendek.
+**[GÖRÜNTÜ]** Zeynep sandalın çarptığı kayanın dibine eğilir. Yosunun altında taşa kazınmış çok eski bir pusula gülü.
 
-**MERT:** Gardiyan! Pencerede katil var!
-
-**[GÖRÜNTÜ]** Koridor. İki gardiyan duvara yaslanmış, kıpırdamıyor.
-
-**GARDİYAN 1 (esneyerek, yüksek sesle):** Pencerede kimse yok. Uyu!
-
-**GARDİYAN 2 (fısıltıyla):** "Pencere" dedi.
-
-**GARDİYAN 1 (fısıltıyla):** Fıkra dedim, Hasan.
-
-**[GÖRÜNTÜ]** İkisi de istemeden avuçlarını açar. Birinin avucunda iki akçe, ötekinin avucunda bir akçe.
-
-**[GÖRÜNTÜ]** Kısa bir geri dönüş, aynı akşam: Akçeler, eldivenli bir elden gardiyanların avucuna düşüyor. Eldivenin kenarında, bilekte taze bir yanık.
-
-**ANLATICI:** Bu kalede pencereye bakmamanın bir fiyatı var. Ve o fiyatı, bileğini senin yaktığın adam ödedi.
-
-**DELİ DURSUN (uykusunda):** Paşa da görmedi.
-
-## Sahne 10 — Nara, 2 Şubat 2026, şafak
-
-**[GÖRÜNTÜ]** Aynı kayalar; uzakta Kilitbahir'in ışıkları yanıyor. Sahil güvenlik botunun mavi ışıkları. Mert'in boş sandalı kayalara vurmuş. Cemal belinden yukarısı suların içinde.
-
-**CEMAL:** Mert! Meeert!
-
-**[GÖRÜNTÜ]** Kıyıda, şarjı bitip düşmüş drone. Cemal onu alır, göğsüne bastırır. Arkada Kaan ve Zeynep nefes nefese kayalardan iniyor.
-
-**KAAN:** Abi, sahil güvenlik ne diyor? Bulurlar değil mi? Bulurlar.
-
-**[GÖRÜNTÜ]** Zeynep cevap vermez. Sandalın çarptığı kayanın dibine eğilir. Yosunun altında, taşa kazınmış bir pusula gülü. Kenarları aşınmış, çok eski.
-
-**ZEYNEP:** Kaan. Bak.
+**ZEYNEP:** Kaan. Şuna bak.
 
 **KAAN:** Mert mi kazımış?
 
 **ZEYNEP:** Bu kazıma yüzlerce yıllık.
 
-**KAAN:** O zaman Mert değil. Mert'in el yazısı bundan kötü.
+**KAAN (gülmeye çalışır, sesi çatlar):** O zaman Mert değil. Mert'in el yazısı bundan kötü.
 
-**[GÖRÜNTÜ]** Arkalarında Hamdi dede durmuş; kazımaya bakıyor. Avucunda pusulanın boş, eski kutusu.
+**[GÖRÜNTÜ]** Arkalarında Hamdi Dede durmuş, kazımaya bakıyor. Avucunda pusulanın boş kutusu.
 
-**HAMDİ DEDE (fısıltıyla):** İkinci kez.
+**HAMDİ DEDE (fısıltıyla):** Aynı yer…
 
 **[SES]** Dalga sesi. Siyah ekran.
 
 ## İKİNCİ PERDE
 
-## Sahne 11 — Zindan, üç gün sonra
+## Sahne 9 — Zindan, üç gün sonra
 
-**[GÖRÜNTÜ]** Hızlı kurgu: Duvara çizilen üç çentik. Güneş, sonra ay. Paşa, Mert'in ekmeğini kapıp kaçıyor. Dursun kemik bir zarla oyun öğretiyor; Mert her seferinde kaybediyor.
+**[GÖRÜNTÜ]** Hızlı kurgu: Duvara çizilen üç çentik. Paşa, Mert'in ekmeğini kapıp kaçıyor. Dursun kemik bir zarla oyun öğretiyor; zarı atıyor, beğenmiyor, eliyle çevirip altıya getiriyor. Mert her seferinde kaybediyor.
 
-**ANLATICI:** Üç gün. Duvarda üç çentik. Bir sıçan ekmeğini çalıyor, bir deli sana zar oynamayı öğretiyor ve her seferinde kaybediyorsun.
+**ANLATICI:** Üç gün. Kimse adını sormadı.
 
-**MERT:** Bu zar neden yapılmış?
+**MERT:** Hile yapıyorsun!
+
+**DELİ DURSUN:** Kural öyle. Zarı atan değil, zarın sahibi kazanır.
+
+**MERT:** Bu zar neyden yapılmış?
 
 **DELİ DURSUN:** Eski hücre arkadaşımdan. *(Zarı öper.)* Çok sessiz adamdı.
 
 **MERT:** …
 
-**DELİ DURSUN (birden ciddi):** Kadının önünde üç şeyi yapmayacaksın. Bağırmayacaksın, yalvarmayacaksın, o tuhaf dilinle konuşmayacaksın. Az konuşanı deli sanmazlar. *(Sıçana)* Ben çok konuşuyorum Paşa, o yüzden buradayım.
+**DELİ DURSUN (birden ciddi):** Kadı Efendi'nin önünde üç şeyi yapmayacaksın. Bağırmayacaksın, yalvarmayacaksın, o tuhaf kelimelerini söylemeyeceksin. Az konuşanı deli sanmazlar. *(Sıçana)* Ben çok konuşuyorum Paşa, o yüzden buradayım. *(Mert'e)* Bir de dördüncüsü vardı. Çok önemliydi. Unuttum.
 
 **[SES]** Kapı açılır.
 
-**GARDİYAN 1:** Kalk, katil. Kadı bekler.
+**GARDİYAN 1:** Kalk. Kadı bekler.
 
-**[GÖRÜNTÜ]** Mert kalkarken taşın arkasından telefonu çekip çorabına kaydırır.
+**[GÖRÜNTÜ]** Mert taşın arkasından telefonu alıp çorabına saklar.
 
-**DELİ DURSUN (arkasından):** Asılırsan ayakkabılarını bana bırak! Paşa öyle diledi!
+**DELİ DURSUN (arkasından):** Asılırsan ayakkabılarını bana bırak! Sol tekini. Sağı Paşa'nın!
 
-## Sahne 12 — Kadının huzuru
+**[GÖRÜNTÜ]** Kapı kapanır. Dursun karanlıkta bir an düşünür, parmağını kaldırır.
 
-**[GÖRÜNTÜ]** Taş bir salon, kalabalık. Kadı Nureddin Efendi: yaşlı, beyaz sakallı, sıcak gözlü. Bir yanda Hamza ve azaplar, öbür yanda siyahlar içinde Saliha; sol avucu sarılı. Kalabalığın önünde ipek giysili Venedikli tüccar Corvi; elinde ince deri eldivenler. Arka sırada, kimsenin dikkat etmediği genç bir kız.
+**DELİ DURSUN (kendi kendine):** Dördüncüsü: asılmayacaksın.
+
+## Sahne 10 — Kadı Efendi'nin huzuru
+
+**[GÖRÜNTÜ]** Kalabalık bir taş salon. Kadı Nureddin Efendi: yaşlı, beyaz sakallı, sıcak gözlü. Bir yanda Hamza ve azaplar, öbür yanda siyahlar içinde Saliha. Kalabalığın içinde Venedikli tüccar Corvi ve arkasında genç bir kız, Nur.
 
 **[GÖRÜNTÜ]** Azaplar Mert'i dizlerinin üstüne çöktürür.
 
 **KADI:** Yavaş. Hüküm verilmeden burada kimse diz çöktürülmez. Kaldırın evladı.
 
-**HAMZA:** Efendim, bu adam Murad Efendi'nin başında, eli kanlı yakalandı. Kaçmaya kalktı. Üstünde şeytan işi bir ateş aleti vardı. Kısas isterim.
+**HAMZA:** Efendim, bu adam Murad Efendi'nin kulübesinin önünde, eli kanlı yakalandı. Kaçmaya kalktı. Üstü başı acayip. Cebinden ateş saçan bir alet çıktı; karanlıkta yitti.
 
-**KADI:** O alet nerede?
+**[GÖRÜNTÜ]** "Yitti" derken Hamza'nın eli bir an kemerine gider, geri çekilir.
 
-**[GÖRÜNTÜ]** Hamza'nın eli bir an kemerine gider, geri çekilir.
+**KADI (Mert'e, yumuşak):** Korkma evladım. Kimsin, nereden gelirsin?
 
-**HAMZA:** Denize attım, efendim.
+**MERT (hızlı, panikle):** Ben kimseyi öldürmedim! Suya düştüm, akıntı beni çekti, çıktığımda kulübe yanıyordu! Maskeli adamlar yaptı!
 
-**ANLATICI:** Yalan. Çakmak şu an kemerinde. Neden sakladığını bilmiyorsun.
+**KADI (kâtibine):** Ne der bu?
 
-**KADI (Mert'e, yumuşak):** Korkma evladım. Anlat bakalım.
+**KÂTİP:** Yarısı Frenkçe gibi, efendim. Tuhaf bir lisan.
 
-**MERT:** Ben kimseyi öldürmedim. Suya düştüm, kulübe yanıyordu, adamlar…
+**KADI:** Aranızda bu gencin dilinden anlayan var mı?
 
-**KADI (kâtibine):** Ne dedi bu?
+**NUR (kalabalıktan öne çıkar):** Ben anlarım, efendim.
 
-**KÂTİP:** Yarısı Frenkçe gibi, efendim.
+**[GÖRÜNTÜ]** Corvi'nin yüzü bir an sertleşir ama hemen gülümser.
 
-**KADI:** Bu salonda bu gencin dilini anlayan var mı?
+**KADI:** Kimdir bu kız?
 
-**[SESSİZLİK]** Kalabalık birbirine bakar.
+**CORVİ:** Yeğenimdir, Kadı Efendi. Limanda büyüdü, her lisanı söker.
 
-**NUR (arka sıradan öne çıkarak):** Ben anlarım, efendim.
+**[GÖRÜNTÜ]** Nur Mert'in yanına gelir, ona bakmaz bile.
 
-**[GÖRÜNTÜ]** Corvi'nin yüzü bir an düşer.
-
-**KALABALIKTAN BİRİ:** Bu Corvi'nin yeğeni! Frenkçeyi su gibi konuşur.
-
-**KADI:** Öyle mi Corvi?
-
-**CORVİ (derin bir nefes verip gülümseyerek):** …konuşur, efendim konuşur. Kim tutabilir ki onu.
-
-**[GÖRÜNTÜ]** Nur Mert'in yanına gelir. Ona bakmaz bile.
-
-**NUR (alçak sesle):** Kısa konuş. Ağlarsan çeviremem.
+**NUR (alçak, keskin):** Kısa konuş. Ağlarsan çeviremem.
 
 **MERT:** Ağlamıyorum!
 
 **NUR:** Henüz.
 
-**[GÖRÜNTÜ]** Mert anlatır, Nur çevirir: kısa, düzgün, ikna edici.
+**[GÖRÜNTÜ]** Mert kısaca anlatır; Nur onun modern cümlelerini kadının anlayacağı dile çevirir.
 
-**NUR:** Efendim, bu genç denizden çıkmış. Nara'daki kulübenin önüne kendini zor atmış. Maskelileri o da görmüş.
+**NUR:** Efendim, kayığı devrilmiş, denize düşmüş. Akıntı onu Nara'ya atmış. Vardığında kulübe yanıyormuş; katilleri kendi gözüyle görmüş.
 
-**[GÖRÜNTÜ]** Mert bir an Nur'a bakar.
+**SALİHA (öne çıkar):** Doğru söyler, Kadı Efendi. Babama yardım etti. Katilin bileğini yanan odunla bu genç yaktı.
 
-**ANLATICI:** Kulübe. Ona kulübeden hiç bahsetmedin.
+**[GÖRÜNTÜ]** Corvi'nin cübbesinin kolu hafifçe sıyrılır; bileğinde taze bir sargı görünür. Mert'in gözleri büyür.
 
-**SALİHA:** Bu genç babamı kurtarmaya çalıştı, efendim. Maskelinin bileğini yaktı, kendi gözümle gördüm.
+**MERT:** Bu o! Bileğine bakın! Kadı Efendi, o adam!
 
-**[GÖRÜNTÜ]** Yakın plan: Corvi'nin eldivenli eli kasılır. Eldivenle bilek arasında kızarık bir çizgi. Corvi, Mert'e bakıp gülümser; dudakları sessizce kıpırdar: "Görüşürüz."
+**[GÖRÜNTÜ]** Mert öne atılır, azaplar tutar. Nur aniden tırnaklarını Mert'in koluna geçirip onu durdurur.
 
-**ANLATICI:** Eldiveninin altında taze bir yanık. Tam senin vurduğun yerde.
+**NUR (kadıya, sakin):** Aklı karışık, efendim. Korkudan sayıklar.
 
-**MERT:** Efendim, o adam! Kulübedeki…
+**MERT (fısıltıyla):** Bırak, katil o!
 
-**[GÖRÜNTÜ]** Nur tırnaklarını Mert'in koluna geçirir.
+**NUR (fısıltıyla):** Bağırırsan seni burada asarlar. Kapa çeneni.
 
-**NUR (kadıya, gülümseyerek):** Teşekkür etmek istiyor, efendim.
+**KADI:** Corvi, bileğine ne oldu?
 
-**MERT (fısıltıyla):** Ne yapıyorsun?!
+**CORVİ (gülümseyerek, sargıyı kolunun altına çekerek):** Mum devrildi, efendim. Hizmetçim şahittir.
 
-**NUR (fısıltıyla):** Seni ipten alıyorum. Kapa çeneni.
+**[GÖRÜNTÜ]** Saliha'nın yüzü taş kesilir; gözü sargıdan ayrılmaz. Corvi, Mert'e soğukça gülümser.
 
-**KADI:** Zanlı şimdilik serbest; şehirden çıkmayacak. Azap Hamza, bu genç senin gözetiminde. Bir kılına zarar gelirse hesabını senden sorarım.
+**KADI:** Bu iş bugün bitmez; şahitler daha dinlenecek. O vakte dek bu genç kasabadan ayrılmaz.
 
-**HAMZA:** Efendim, bu katil benim evime mi…
+**HAMZA:** Efendim, bu adamı sokağa mı salalım? Bari benim gözümün önünde olsun. Kaçarsa hesabını ben veririm.
 
-**KADI:** Kadının sözüne "ama" denmez, azap. *(Mert'e)* Sen de akıllı dur, evladım.
+**KADI:** Madem kefil oluyorsun Hamza, senin yanında kalsın. Ama kılına zarar gelirse hesabını senden sorarım. *(Mert'e)* Sen de akıllı dur, evladım.
 
-## Sahne 13 — Salonun kapısı
+## Sahne 11 — Hamza'nın evi, akşam
 
-**[GÖRÜNTÜ]** Kalabalık dağılıyor. Corvi, Mert'in yanından geçerken omzunu sertçe çarpar, eğilir.
+**[GÖRÜNTÜ]** Küçük taş bir ev. Hamza, Mert'i avludaki samanlığa iter, kapıyı sürgüler.
 
-**CORVİ (kulağına, düzgün Türkçeyle):** Bileğim iyileşir, evlat. Senin boynun iyileşmez.
+**HAMZA:** Kadı inandı, hanım inandı. Ben inanmadım. Kapıdan bir adım atarsan acımam.
 
-**[GÖRÜNTÜ]** Corvi gider. Hamza, Mert'i ensesinden yakalayıp çeker.
+**[GÖRÜNTÜ]** Hamza gece nöbetine çıkar. Az sonra sürgü çekilir, kapı aralanır: elinde kandil ve bir tas çorbayla Saliha.
 
-**HAMZA:** Yürü. Kadı seni korur. Ben korumam.
+**MERT:** Kocan "Bir adım atarsan acımam" dedi.
 
-**[GÖRÜNTÜ]** Mert dönüp bakar. Merdivenlerin üstünde Nur ona bakıyor. Göz göze gelince başını çevirir.
+**SALİHA:** Çorbanı iç.
 
-## Sahne 14 — Hamza'nın evi, akşam
+**[GÖRÜNTÜ]** Saliha avucunu açar: pirinç pusula. Mert'in önüne bırakır.
 
-**[GÖRÜNTÜ]** Küçük taş bir ev. Hamza, Mert'i avludaki samanlığa iter.
+**MERT (nefesini tutarak):** Bu… sende miydi?
 
-**HAMZA:** Burada yatacaksın. Kapıdan bir adım atarsan kadı falan dinlemem.
+**SALİHA:** Kumda buldum. Babam son nefesinde buna baktı. "Sudan çıkanı koru" dedi.
 
-**MERT:** Ben katil değilim!
+**[GÖRÜNTÜ]** Saliha pirinç tüpten kenarları yanmış bir deri harita açar. Nara'nın kıyıları, iki akıntı katmanı, dolunay ve pusula gülü. Mert pusulanın kapağını çevirir: işleme birebir aynıdır.
 
-**HAMZA:** Kadı inandı. Hanım inandı. Ben inanmadım.
+**ANLATICI:** Pusulanın kapağındaki işleme, haritadaki gülle çizgi çizgi aynı.
 
-**[GÖRÜNTÜ]** Hamza kapıyı çarpıp gece nöbetine çıkar. Az sonra kapı aralanır: elinde kandil ve bir tas çorbayla Saliha.
+**MERT:** Bu çizgiyi gördüm… suya düşmeden hemen önce.
 
-**MERT:** Kocan sofra yok dedi.
+**SALİHA (gözleri dolarak, öfkeyle):** Babam ömrünü buna verdi. O Venedikli… Corvi. Yıllarca haritayı satın almak istedi, babam onu kapıdan kovdu. Şimdi de babamın canını aldı.
 
-**SALİHA:** Sofradan söz etti. Çorbadan etmedi.
+**MERT:** Bu harita beni eve götürebilir mi?
 
-**[GÖRÜNTÜ]** Saliha avucunu açar: pusula. Mert'in eline bırakır.
+**SALİHA (soğuk, kararlı):** Bilmiyorum. Ama babamın kanı yerde kalmayacak. Sen o adamı gördün, tanıdın. Onu birlikte bulacağız… sonra ne yaparsan yap.
 
-**MERT:** Bunu… sen mi buldun?
+**[GÖRÜNTÜ]** Saliha haritayı tüpe koyup çıkar. Kapıda sürgüye uzanır, durur; sürgüyü çekmeden gider.
 
-**SALİHA:** Kumda buldum. Babam son nefesinde buna bakıyordu. "Sudan çıkanı koru" dedi. Ben babamı hiç yalancı çıkarmadım, şimdi de çıkarmam.
+**[GÖRÜNTÜ]** Samanlığın aralığından Mert görür: evin içinde Saliha tüpü ocağın yanındaki gevşek bir taşın arkasına saklar. Mert pusulayı gömleğinin altına sokar.
 
-**[GÖRÜNTÜ]** Saliha pirinç tüpten kenarları yanmış bir deri harita çıkarıp açar. Nara'nın kıyıları. Suyun içinde iki katman ve arasında ince bir çizgi. Kenarlarda ay çizimleri. Bir yamacın altında, suyun içinden geçen noktalı bir yol; yolun sonunda bir kapı ve kapının ortasında bir pusula gülü.
+**ANLATICI:** Sürgüyü çekmedi. Tahtanın aralığından bir şey daha görüyorsun: harita, ocağın yanındaki gevşek taşın arkasında.
 
-**[GÖRÜNTÜ]** Mert pusulanın kapağını çevirir. İşleme birebir aynı.
+## Sahne 12 — Corvi'nin evi, aynı gece
 
-**MERT:** Bu çizgiyi gördüm. Düşmeden önce. Bu haritayı da… bunun diğer yarısını müzede gördüm.
+**[GÖRÜNTÜ]** Mumlu, karanlık bir oda. Corvi sargılı bileğini tutuyor. Karşısında yüzü gölgede kalan pelerinli bir adam.
 
-**SALİHA:** Müze ne?
+**PELERİNLİ:** Pusula çocuğun boynundaydı, sen eli boş döndün.
 
-**MERT:** Boş ver. Bu harita beni eve götürebilir mi?
+**CORVİ:** Kâtibin kızı yanan kulübeden bir şeyle çıktı, kayıktan gördüm. Kız, azabın karısı. Kadı çocuğu da o eve verdi. Pusula da harita da o evde.
 
-**SALİHA:** Babam öyle inanırdı. Bu yüzden öldü.
+**[GÖRÜNTÜ]** Pelerinli masaya yürür, Corvi'nin sargılı bileğini yakalayıp sıkar.
 
-**[GÖRÜNTÜ]** Haritanın kenarında bir not: "Elli yıl kadar evvel sudan tuhaf dilli bir genç çıktı. Venedikliler alıp götürdü."
+**ANLATICI:** Corvi acıyı yutuyor. Bu odada inleyenin sonu belli.
 
-**MERT:** Babanla dövüşen adam kadıdaydı. Corvi. Bileğinde yanık var.
+**PELERİNLİ:** Üstat elli yıldır o pusulayı bekliyor. Ottavia'nın ise sabrı kalmadı. Bu gece. İkisini de getirmezsen bir sonraki dolunayda Nara'nın dibine sen gidersin.
 
-**SALİHA:** Corvi… Babamdan yıllarca bir şey satın almak istedi. Babam hep kovardı.
+**[GÖRÜNTÜ]** Pelerinli masaya tek bir küçük şişe bırakıp çıkar. Corvi şişeyi alır, kilitli bir çekmeceyi açar: içeride dört şişe daha parlar. Şişelerden birini kemerine takar. Elleri artık titremez. Maskesini ve bıçağını kuşanır.
 
-**[GÖRÜNTÜ]** Saliha'nın yanık avucu yumruk olur.
-
-**SALİHA:** Anlaşalım. Sen babamın katillerini bulmama yardım edersin. Ben bu haritayla seni geldiğin yere göndermeye çalışırım. Hamza bilmeyecek.
-
-**MERT:** Anlaştık.
-
-**[GÖRÜNTÜ]** Saliha haritayı yine koynuna sokup eve döner. Mert pusulayı gömleğinin altına saklar.
-
-## Sahne 15 — Corvi'nin evi, aynı gece
-
-**[GÖRÜNTÜ]** Mumlu bir oda. Corvi eldivenini çıkarır; bileğindeki yanık su toplamış. Karşısında yüzü gölgede kalan pelerinli biri, arkasında iki iri adam.
-
-**PELERİNLİ:** Harita?
-
-**CORVİ:** Kâtibin kızında. Ve pusula… sudan gelen çocuğun boynundaydı. Gerçek pusula.
-
-**[GÖRÜNTÜ]** Pelerinli bir an susar.
-
-**PELERİNLİ:** Üstat elli yıldır o pusulayı arıyor. Sen onu gördün ve elini boş mı çevirdin?
-
-**[GÖRÜNTÜ]** Pelerinli, Corvi'nin yanık bileğini yakalayıp sıkar. Corvi'nin çığlığı boğazında kalır.
-
-**PELERİNLİ:** Ottavia sabırsızlanıyor. Piri Reis Mısır'da çürüyor; haritayı okumanın hesabı o ihtiyarın kafasında. Mağaraya giden yol açıldığında harita da pusula da bizde olacak. Osmanlı bu boğazı bir daha görmeyecek.
-
-**CORVİ:** Evde azap var…
-
-**PELERİNLİ:** Bu gece. İkisini de getireceksin. *(Masaya üç küçük şişe koyar.)* Üç şişe. Hesabını verirsin.
-
-**PELERİNLİ:** Getirmezsen bir sonraki dolunayda seni Nara'nın dibine biz atarız.
-
-**[GÖRÜNTÜ]** Pelerinli adamlarıyla çıkar. Corvi titreyen eliyle bileğini tutar. Sonra titreme durur.
-
-**[GÖRÜNTÜ]** Corvi şişelerden birini masanın gizli çekmecesine koyar. Çekmecede zaten dört şişe daha var. Sonra yüzüğünü sıcak bir mum damlasına bastırır: örgütün sis mührü, kusursuz. Mumu parmağıyla ezer. Maskesini ve bıçağını alır.
-
-**ANLATICI:** Üç şişe aldı. Çekmecesinde çok daha fazlası var. Bir de kimsenin ona vermediği bir mühür.
-
-## Sahne 16 — Samanlık, gece yarısı
+## Sahne 13 — Samanlık, gece yarısı
 
 **[SES]** Kapıya hafif bir vuruş.
 
 **[GÖRÜNTÜ]** Mert kapıyı aralar. Nur, elinde bir somun ekmek.
 
-**NUR:** Kadıda seni kurtardım. Teşekkür bilmez misin?
+**NUR:** Kadının önünde canını kurtardım. Teşekkür yok mu?
 
 **MERT:** Kolumu kanattın.
 
-**NUR:** Kolun yerine boynun gidecekti.
+**NUR:** Boynun kopsa daha mı iyiydi?
 
-**MERT:** O ipekli Venedikli senin amcan. O bir katil.
+**MERT:** O Venedikli amcan katil. Biliyorsun, değil mi?
 
 **[GÖRÜNTÜ]** Nur bir an susar.
 
-**NUR:** Amcamı ben seçmedim. Ye. Aç adam düşünemez.
+**NUR:** Akrabanı seçemezsin. Ye şunu.
 
-**[GÖRÜNTÜ]** Ekmeği Mert'in göğsüne bastırır. Kapıda durur; duvarda Mert'in kömürle çizdiği Nara kıyısına bir an fazla bakar.
+**[GÖRÜNTÜ]** Ekmeği Mert'in göğsüne bastırır. Kapıda durur, duvarda Mert'in kömürle çizdiği Nara kıyısına bakar.
 
 **NUR:** Kıyı yanlış. Burun daha sivri.
 
-**MERT:** Sen nereden bileceksin?
+**MERT:** Sen nereden biliyorsun?
 
-**NUR:** Tüccar kızıyız. Haritaya bakarız.
+**NUR:** Limanda büyüdüm.
 
-**[GÖRÜNTÜ]** Nur karanlığa karışır. Mert ekmeği böler. İçinden sis mühürlü, katlanmış bir kâğıt düşer: "Haritayı getir. Seni eve gönderelim."
+**[GÖRÜNTÜ]** Nur karanlığa karışır. Tam o anda evin içinden bir şangırtı ve Saliha'nın boğuk çığlığı duyulur.
 
-**[SES]** Evin içinden bir şangırtı. Boğuk bir çığlık: Saliha.
+**[GÖRÜNTÜ]** Mert avluya fırlar, eve dalar. Kandil devrilmiş, sönmek üzere titriyor; sonra söner. Oda yalnızca pencereden düşen ay ışığıyla aydınlık. Maskeli bir adam Saliha'yı arkadan yakalamış, bıçak boğazında. Maskenin deliklerinden mor parlayan damarlar. Bıçak tutan bilekte kirli bir sargı.
 
-**[GÖRÜNTÜ]** Mert avluya fırlar, eve dalar. Kandil yere düşmüş, alev kilimi yalıyor. Maskeli bir adam Saliha'yı arkadan yakalamış; bıçak boğazında. Saliha haritanın tüpünü göğsüne bastırıyor. Maskenin deliklerinde mor parlayan damarlar. Bıçak tutan bilekte kirli bir sargı.
+**ANLATICI:** Kandil sönüyor. Ay ışığında önce mor gözleri seçiyorsun, sonra Saliha'nın boğazındaki bıçağı.
 
-**MASKELİ (yabancı aksanla):** Sudan gelen. Tam zamanında.
+**MASKELİ (yabancı aksanla):** Sudan gelen. Tam vaktinde. Kadının üstünde yok. Harita nerede? Pusulayı da masaya koy.
 
-**MASKELİ:** Harita. Ve boynundaki pusula. İkisi de masaya.
-
-**SALİHA:** Verme! Babam bunun için öldü!
+**SALİHA:** Söyleme!
 
 **[GÖRÜNTÜ]** Bıçak bastırır. Saliha'nın boynunda bir damla kan.
 
-**MASKELİ:** Üçe kadar. Bir…
+**MASKELİ:** Üçe kadar sayıyorum. Bir…
 
-**[GÖRÜNTÜ]** Mert'in eli pusulaya gider, sonra durur. Yavaşça çorabına iner. Telefonun kenarına dokunur.
+**ANLATICI:** Elin pusulaya gidiyor… sonra duruyor. O mor gözler. Zindandaki o beyaz ışık.
+
+**[GÖRÜNTÜ]** Mert'in eli yavaşça çorabına iner; parmakları telefonun yan tuşlarına kenetlenir.
 
 **MASKELİ:** İki…
 
@@ -726,15 +600,15 @@
 
 **[GÖRÜNTÜ]** Siyah ekranın üstünde, yavaş ve sessiz, birer saniyelik donmuş kareler.
 
-**[GÖRÜNTÜ]** Nur, merdivenlerin üstünde başını çevirirken.
+**[GÖRÜNTÜ]** Nur, Mert'in kolundan tırnaklarını çekerken.
 
-**ANLATICI:** Seni ipten aldı. Kulübeyi kimse söylemeden bildi.
+**ANLATICI:** Seni ipten aldı. Amcasını da.
 
-**[GÖRÜNTÜ]** Hamza, kemerindeki çakmağa dokunurken.
+**[GÖRÜNTÜ]** Hamza'nın eli kemerinde.
 
-**ANLATICI:** Seni katil sanıyor. Ama kadıya yalan söyledi.
+**ANLATICI:** Ateş aletini kaybettiğini söyledi.
 
-**[GÖRÜNTÜ]** Corvi'nin yüzüğü, sıcak mumun üstünde.
+**[GÖRÜNTÜ]** Corvi'nin çekmecesinde parlayan şişeler.
 
 **ANLATICI:** Herkese korkak görünen bir adam.
 
@@ -742,35 +616,34 @@
 
 **ANLATICI:** Işığını gören bir deli.
 
-**[GÖRÜNTÜ]** Kayadaki yüzyıllık pusula gülü. Bir dalga üstünden geçer.
+**[GÖRÜNTÜ]** Kayadaki pusula gülü. Bir dalga üstünden geçer.
 
-**ANLATICI:** Beş yüz yıldır seni bekleyen bir işaret.
+**ANLATICI:** Yüzlerce yıldır seni bekleyen bir işaret.
 
 **[SES]** Dalga. Siyah ekran.
 
 ## Süreklilik ve doğrulama
 
 ### Süreklilik kaydı (1. bölüm sonu)
+
 | Konu | Durum |
 | --- | --- |
-| Tarih | 1552 sonbaharı, Sultan Süleyman'ın saltanatının 33. yılı. Mert'in gelişinden dört gün sonrası. Bir sonraki dolunay yaklaşık 26 gün sonra. Ekranda gün ya da şarj göstergesi yok. |
-| Mert | Kadı tarafından şimdilik serbest; Hamza'nın samanlığında. Pusula gömleğinin altında, telefon çorabında. Bölüm, eli telefona inerken biter. |
-| Pusula | Kumsalda düştü, Saliha gizlice aldı ve Mert'e geri verdi. Kapağındaki işleme, haritadaki mağara kapısının pusula gülüyle aynı. Corvi pusulayı gördü ("La bussola"). |
-| Harita | Saliha'da, pirinç tüpte. Kapı katmanları, dolunaylar, mağaraya giden yol ve kilit. Kenarında Hayri'ye işaret eden not. |
-| Saliha | Babasına güveniyor, Mert'le gizli anlaşma yaptı. Son fısıltıyı ("Gerisi Reis'in kafasında") saklıyor. Bölüm sonunda maskelinin elinde. |
-| Hamza | Alarmdan önce geldi, cesedin başında korkudan dondu, çakmağı saklıyor. Bölüm sonunda gece nöbetinde. |
-| Corvi | Kulübedeki, penceredeki ve son sahnedeki maskeli. İksir içiyor. Gardiyanlara pencere için rüşvet verdi. Pelerinliye şişe sayısında yalan söyledi; çekmecesinde gizli şişeler, yüzüğünde örgüt mührünün kopyası var. |
-| Nur | Kalabalıktan kendi çıktı, Corvi durduramadı. Kulübeyi kimse söylemeden bildi. Sis mühürlü notu getirdi, kıyı çizimini düzeltti. |
-| Örgüt | Amaç: harita + pusula ile mağaranın kaynağına ulaşmak, Osmanlı'yı boğazdan silmek. Ottavia ve Üstat'ın adı geçti. Piri Reis'in Mısır'da olduğunu biliyorlar. |
-| Deli Dursun | Zindanda. Telefonun ışığını gördü ve sustu. |
-| 2026 | Cemal boş sandalı ve drone'u buldu. Kaan ve Zeynep kayada yüzyıllık bir pusula gülü kazıması buldu. Dedenin elinde pusulanın boş kutusu: "İkinci kez." |
+| Tarih | 1553 başı (kış), Sultan Süleyman'ın saltanatının 33. yılı. Mert'in gelişinden dört gün sonrası. Ekranda gün ya da şarj göstergesi yok. |
+| Mekân | Nara kıyısı, Kale-i Sultaniye (Çimenlik) zindanı, kasabada Hamza'nın evi ve Corvi'nin evi; hepsi Anadolu yakasında. Kilitbahir karşı kıyıda. |
+| Mert | Kadı tarafından şimdilik serbest, kasabadan çıkamaz; Hamza'nın samanlığında. Pusula gömleğinin altında, telefon çorabında. Fenerin iksirli gözleri kamaştırdığını zindanda öğrendi. Bölüm, eli telefona inerken biter. |
+| Pusula | Kumsalda düştü, Saliha gizlice aldı ve Mert'e geri verdi. Kapağındaki işleme haritadaki pusula gülüyle aynı. Corvi pusulayı gördü ("La bussola"). |
+| Harita | Hamza'nın evinde, ocağın yanındaki gevşek taşın arkasında, pirinç tüpte. Yerini Saliha ve Mert biliyor. |
+| Saliha | Sol avucu yanık. Babasının son fısıltısını saklıyor (Mert duymadı). Mert'le birlikte Corvi'yi bulmaya karar verdi; samanlığın sürgüsünü açık bıraktı. Bölüm sonunda maskelinin elinde. |
+| Hamza | Alarmdan önce geldi, cesedin başında korkudan dondu ("Bu gece burada ne işi vardı…"). Çakmağı kemerinde saklıyor, kadıya "yitti" dedi. Mert'in kefili. Bölüm sonunda gece nöbetinde. |
+| Corvi | Kulübedeki, penceredeki ve son sahnedeki maskeli. İksir içiyor; gözleri keskin ışığa hassas. Kadıya bileği için "mum devrildi" dedi. Pelerinliden tek şişe aldı, çekmecesinde dört şişe daha var. |
+| Nur | Corvi'nin yeğeni olarak tanıtıldı. Kadıda Mert'i çevirdi ve Corvi'yi suçlamasını engelledi. Saldırıdan hemen önce samanlıktaydı. Kıyı çizimini düzeltti. |
+| Örgüt | Pelerinli aracı. Üstat (elli yıldır pusulayı bekliyor) ve Ottavia'nın adı geçti. Harita + pusula peşinde. |
+| Deli Dursun | Zindanda. Telefonun ışığını ve kendi yüzünü gördü, sustu; telefonun saklandığı taşı biliyor. |
+| 2026 | Cemal boş sandalı ve drone'u buldu. Kaan ve Zeynep kayada yüzyıllık bir pusula gülü kazıması buldu. Dede ezgiyi Mert'e son kez söyledi; kazımayı 1975'te de görmüştü ("Aynı yer…"). Elinde pusulanın boş kutusu. |
 
 ### Doğrulama listesi
 
-- DOĞRULAMA GEREKİYOR: 1552'de Nara'ya en yakın kalenin (Kale-i Sultaniye) zindanı ve kadısı var mıydı?
-
-- DOĞRULAMA GEREKİYOR: Kilitbahir'in 1552'de kullanımda olması ve alarm için ne kullanıldığı (çan, davul ya da boru).
-
-- DOĞRULAMA GEREKİYOR: Sultan Süleyman'ın tahta çıkışı (Eylül 1520) ve 1552 sonbaharının saltanatın 33. yılına denk gelmesi.
-
-- DOĞRULAMA GEREKİYOR: 1552 sonunda Piri Reis'in Mısır'da tutuklu olmasının gardiyanların duyabileceği bir haber olup olmadığı.
+- DOĞRULAMA GEREKİYOR: Kale-i Sultaniye'de (Çimenlik) 1553'te zindan, azap birliği ve alarm için kullanılan araç (boru, davul ya da çan).
+- DOĞRULAMA GEREKİYOR: 1553'te Kale-i Sultaniye çevresindeki yerleşimin bir kadısı olup olmadığı ya da kadılığın Gelibolu'da mı bulunduğu.
+- DOĞRULAMA GEREKİYOR: Sultan Süleyman'ın tahta çıkışı (Eylül 1520) ve 1553 başının saltanatın 33. yılına denk gelmesi.
+- DOĞRULAMA GEREKİYOR: 1553 başında Piri Reis'in Mısır'da başının dertte olduğu haberinin gardiyanların duyabileceği bir haber olup olmadığı.

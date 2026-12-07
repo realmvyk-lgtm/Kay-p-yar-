@@ -1,6 +1,6 @@
 # KAYIP YARI — Hikâyenin Genel Özeti
 
-1 Şubat 2026 gecesi Nara'da suya düşen 18 yaşındaki Mert, 1552'de sudan çıkar. Eve dönmesini sağlayacak tek şey bir haritadır: Piri Reis haritasının kayıp yarısı. Bu harita hem zaman kapısının yönünü hem de Nara'nın altındaki gizli mağaranın yolunu gösterir. Mağaranın kilidini açan anahtar ise Mert'in boynundaki, dedesinden kalma pirinç pusuladır. Aynı haritanın ve aynı pusulanın peşinde, mağaradaki güçle Osmanlı'yı silmek isteyen bir örgüt vardır.
+1 Şubat 2026 gecesi Nara'da suya düşen 18 yaşındaki Mert, 1553'de sudan çıkar. Eve dönmesini sağlayacak tek şey bir haritadır: Piri Reis haritasının kayıp yarısı. Bu harita hem zaman kapısının yönünü hem de Nara'nın altındaki gizli mağaranın yolunu gösterir. Mağaranın kilidini açan anahtar ise Mert'in boynundaki, dedesinden kalma pirinç pusuladır. Aynı haritanın ve aynı pusulanın peşinde, mağaradaki güçle Osmanlı'yı silmek isteyen bir örgüt vardır.
 
 ## Harita, pusula ve kilit
 
@@ -59,18 +59,18 @@
 
 ## Kaan ve Zeynep: 2026 hattı
 
-- **Ton:** 1552 karanlık ve gergin; 2026 nefes aldıran taraf. Kaan ile Zeynep sürekli atışır, korkunca şaka yapar. Ama her sahneleri bir ipucunu ilerletir.
-- **Nasıl işler:** Tek zaman çizgisi olduğu için Mert'in 1552'de bıraktığı her iz bugüne kadar dayanır. Mert bunu 2. bölümde fark eder ve bilinçli olarak geleceğe mesaj bırakmaya başlar (kaya kazıması, kitaba yazılmış not, kadı sicilindeki kayıt). Kaan ve Zeynep bu izleri dedenin bilmecesiyle birleştirir.
-- **Sınır:** Bölüm başına en fazla 2–3 kısa sahne. 1552'deki gerilimi asla bölmez; gerilimden sonraki nefes yerine konur.
-- **Sezon sonunda:** Kapıyı 2026 tarafından açmanın yolunu bulurlar; ama bunun için pusula gerekir ve pusula 1552'de.
+- **Ton:** 1553 karanlık ve gergin; 2026 nefes aldıran taraf. Kaan ile Zeynep sürekli atışır, korkunca şaka yapar. Ama her sahneleri bir ipucunu ilerletir.
+- **Nasıl işler:** Tek zaman çizgisi olduğu için Mert'in 1553'de bıraktığı her iz bugüne kadar dayanır. Mert bunu 2. bölümde fark eder ve bilinçli olarak geleceğe mesaj bırakmaya başlar (kaya kazıması, kitaba yazılmış not, kadı sicilindeki kayıt). Kaan ve Zeynep bu izleri dedenin bilmecesiyle birleştirir.
+- **Sınır:** Bölüm başına en fazla 2–3 kısa sahne. 1553'deki gerilimi asla bölmez; gerilimden sonraki nefes yerine konur.
+- **Sezon sonunda:** Kapıyı 2026 tarafından açmanın yolunu bulurlar; ama bunun için pusula gerekir ve pusula 1553'de.
 
 ## Sezon 1: Kayıp Yarı (11 bölüm)
 
 Sezonun sorusu: Mert, haritayı okumayı örgütten önce öğrenebilecek mi? Cevap: Evet, ama sezon sonunda harita güvendiği birinin eliyle örgüte gider.
 
-| # | Bölüm | 1552 | 2026 |
+| # | Bölüm | 1553 | 2026 |
 | --- | --- | --- | --- |
-| 1 | Poyrazlı Dolunay | Mert suya düşer, 1552'de yanan bir kulübenin önünde çıkar. Murad pusulayı görüp "Gerçekmiş!" der ve ölür; Saliha haritayı ateşten çıkarır. Mert katil diye zindana atılır, kadıda Nur'un tercümanlığıyla serbest kalır. Final: Maskeli Corvi, Saliha'nın boğazına bıçak dayayıp haritayı ve pusulayı ister. | Kaan ve Zeynep'in görüntülü araması; şafakta kayada yüzyıllık bir pusula gülü kazıması. |
+| 1 | Poyrazlı Dolunay | Mert suya düşer, 1553'de yanan bir kulübenin önünde çıkar. Murad pusulayı görüp "Gerçekmiş!" der ve ölür; Saliha haritayı ateşten çıkarır. Mert katil diye zindana atılır, kadıda Nur'un tercümanlığıyla serbest kalır. Final: Maskeli Corvi, Saliha'nın boğazına bıçak dayayıp haritayı ve pusulayı ister. | Kaan ve Zeynep'in görüntülü araması; şafakta kayada yüzyıllık bir pusula gülü kazıması. |
 | 2 | Bekçinin Sorusu | Bıçaklı sahne çözülür, Gelibolu çatılarında kovalamaca. Haritanın arkasında Murad'ın notu: "Ay Bekçisi soruyu sorar; cevabı bilmeyen suya döner." Mert, kayadaki kazımayı kendisinin yapacağını anlar ve geleceğe ilk mesajını bırakır. | Kazımadaki işareti dedenin pusulasının kapağıyla eşleştirirler. |
 | 3 | İlk Pencere | 1 Aralık dolunayı. Mert yarım bilgiyle eve dönmeyi dener, katmanlar arasında kaybolmak üzereyken onu gizlice izleyen Nur kurtarır. Saliha son fısıltıyı açıklar. Piri Reis'in Mısır'da tutuklandığı haberi gelir. | Mert'in mesajı bulunur; Kaan "Bu bir şaka" der, Zeynep emin değil. |
 | 4 | Yola Çıkış | Yorgo'nun gemisiyle Mısır'a: Mert, Saliha, Hamza ve tercüman olarak katılan Nur. Takip eden gemi; Ottavia ilk kez görünür. | — |

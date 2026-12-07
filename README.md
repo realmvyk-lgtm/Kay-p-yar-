@@ -1,6 +1,6 @@
 # KAYIP YARI
 
-Türkçe YouTube animasyon dizisi. 18 yaşındaki Mert, 2026'da Çanakkale Boğazı'nda Nara'da suya düşer ve 1552'de çıkar. Eve dönmenin tek yolu Piri Reis haritasının kayıp yarısıdır.
+Türkçe YouTube animasyon dizisi. 18 yaşındaki Mert, 2026'da Çanakkale Boğazı'nda Nara'da suya düşer ve 1553'de çıkar. Eve dönmenin tek yolu Piri Reis haritasının kayıp yarısıdır.
 
 Bu depo, dizinin güncel ve onaylı metinlerini tutar. Her yeni oturum buradan devam eder; baştan başlanmaz.
 
@@ -14,7 +14,7 @@ Bu depo, dizinin güncel ve onaylı metinlerini tutar. Her yeni oturum buradan d
 
 ## Durum (7 Aralık 2026)
 
-- 1. bölüm senaryosu tamamlandı ve onaylandı.
+- 1. bölüm senaryosu v5.3 olarak güncellendi ve onaylandı (yapımcının v5 revizyonu + Kaan/Deli Dursun mizahı + inceleme düzeltmeleri). 1553 sahneleri Kale-i Sultaniye (Çimenlik) çevresinde geçer.
 - Sıradaki iş: 2. bölüm "Bekçinin Sorusu". 1. bölümün bıçaklı finalinden (Corvi, Saliha'nın boğazında bıçak; Mert'in eli çorabındaki telefona iniyor) devam eder.
 
 ## Claude Docs kaynakları
