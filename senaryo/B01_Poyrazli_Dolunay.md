@@ -62,7 +62,7 @@
 
 **[GÖRÜNTÜ]** Dede ayağa kalkar, çekmeceden ipli, pirinç bir pusula çıkarır.
 
-**HAMDİ DEDE (boğuk):** Madem dinlemiyorsun… bari bunu boynundan çıkarma. Hayri o gece yanına almamıştı.
+**HAMDİ DEDE (boğuk):** Madem söz dinlemiyorsun… bari bunu boynundan çıkarma. Hayri o gece yanına almamıştı.
 
 **[GÖRÜNTÜ]** Pusulayı Mert'in boynuna geçirir.
 
@@ -270,7 +270,7 @@
 
 **[GÖRÜNTÜ]** Dursun zincirini şıngırdatarak Mert'e yaklaşır, burnunu Mert'in ıslak yakasına dayayıp koklar.
 
-**DELİ DURSUN:** Deniz kokuyorsun. Tuzlu. *(Gözlerini kısar.)* Balık mısın?
+**DELİ DURSUN:** Deniz kokuyorsun. Tuzlu… *(Gözlerini kısar.)* Balık mısın?
 
 **MERT:** Ne?!
 
@@ -500,11 +500,11 @@
 
 **[GÖRÜNTÜ]** Küçük taş bir ev. Hamza, Mert'i avludaki samanlığa iter, kapıyı sürgüler.
 
-**HAMZA:** Kadı inandı, hanım inandı. Ben inanmadım. Kapıdan bir adım atarsan acımam.
+**HAMZA:** Kadı inandı. Hanım inandı. Ben inanmadım. Kapıdan adımını atarsan acımam.
 
 **[GÖRÜNTÜ]** Hamza gece nöbetine çıkar. Az sonra sürgü çekilir, kapı aralanır: elinde kandil ve bir tas çorbayla Saliha.
 
-**MERT:** Kocan "Bir adım atarsan acımam" dedi.
+**MERT:** Kocan "Kapıdan adımını atarsan acımam" dedi.
 
 **SALİHA:** Çorbanı iç.
 
@@ -520,11 +520,11 @@
 
 **MERT:** Bu çizgiyi gördüm… suya düşmeden hemen önce.
 
-**SALİHA (gözleri dolarak, öfkeyle):** Babam ömrünü buna verdi. O Venedikli… Corvi. Yıllarca haritayı satın almak istedi, babam onu kapıdan kovdu. Şimdi de babamın canını aldı.
+**SALİHA (gözleri dolarak, öfkeyle):** Babam ömrünü buna verdi. O Venedikli… Corvi. Yıllarca satın almak istedi, babam kovdu. Şimdi de canını aldı.
 
 **MERT:** Bu harita beni eve götürebilir mi?
 
-**SALİHA (soğuk, kararlı):** Bilmiyorum. Ama babamın kanı yerde kalmayacak. Sen o adamı gördün, tanıdın. Onu birlikte bulacağız… sonra ne yaparsan yap.
+**SALİHA (soğuk, kararlı):** Bilmiyorum. Babamın kanı yerde kalmayacak. Sen o adamı gördün, tanıdın. Onu birlikte bulacağız… sonra ne yaparsan yap.
 
 **[GÖRÜNTÜ]** Saliha haritayı tüpe koyup çıkar. Kapıda sürgüye uzanır, durur; sürgüyü çekmeden gider.
 
@@ -536,7 +536,7 @@
 
 **[GÖRÜNTÜ]** Mumlu, karanlık bir oda. Corvi sargılı bileğini tutuyor. Karşısında yüzü gölgede kalan pelerinli bir adam.
 
-**PELERİNLİ:** Pusula çocuğun boynundaydı, sen eli boş döndün.
+**PELERİNLİ:** Pusula çocuğun boynundaydı. Sen de eli boş döndün.
 
 **CORVİ:** Kâtibin kızı yanan kulübeden bir şeyle çıktı, kayıktan gördüm. Kız, azabın karısı. Kadı çocuğu da o eve verdi. Pusula da harita da o evde.
 

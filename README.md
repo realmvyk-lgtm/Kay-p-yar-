@@ -15,6 +15,7 @@ Bu depo, dizinin güncel ve onaylı metinlerini tutar. Her yeni oturum buradan d
 ## Durum (7 Aralık 2026)
 
 - 1. bölüm senaryosu v5.3 olarak güncellendi ve onaylandı (yapımcının v5 revizyonu + Kaan/Deli Dursun mizahı + inceleme düzeltmeleri). 1553 sahneleri Kale-i Sultaniye (Çimenlik) çevresinde geçer.
+- 1. bölüm seslendirildi (ElevenLabs, ses kadrosu `SESLER.md`): `ses/B01/` altında tek MP3 (~15,5 dk), konuşan etiketli zaman damgalı metin ve SRT altyazı.
 - Sıradaki iş: 2. bölüm "Bekçinin Sorusu". 1. bölümün bıçaklı finalinden (Corvi, Saliha'nın boğazında bıçak; Mert'in eli çorabındaki telefona iniyor) devam eder.
 
 ## Claude Docs kaynakları
